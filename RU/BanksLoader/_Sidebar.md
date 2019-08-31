@@ -8,6 +8,6 @@
 - [Главная](BanksLoader_RU_Home)
 - [Настройка](BanksLoader_RU_Settings)
 - [Список изменений](BanksLoader_RU_Changelog)
-- [Исходный код](https://github.com/PolyacovYury/PYmods/tree/master/source/scripts/client/gui/mods/mod_BanksLoader.py)
+- [Исходный код](https://github.com/PolyacovYury/PYmods/tree/master/source/scripts/client/gui/mods/mod_BanksLoader.py)  
 
-- [К списку модов](Home_RU)
+* [К списку модов](Home_RU)

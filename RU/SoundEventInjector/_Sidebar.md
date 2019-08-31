@@ -8,6 +8,6 @@
 - [Главная](SoundEventInjector_RU_Home)
 - [Настройка](SoundEventInjector_RU_Settings)
 - [Список изменений](SoundEventInjector_RU_Changelog)
-- [Исходный код](https://github.com/PolyacovYury/PYmods/tree/master/source/scripts/client/gui/mods/mod_SoundEventInjector.py)
+- [Исходный код](https://github.com/PolyacovYury/PYmods/tree/master/source/scripts/client/gui/mods/mod_SoundEventInjector.py)  
 
-- [К списку модов](Home_RU)
+* [К списку модов](Home_RU)
