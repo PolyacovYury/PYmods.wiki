@@ -3,7 +3,7 @@
 [[/images/ru/CamoSelector/MSAPI.jpg]]
 [[[/images/ru/CamoSelector/shot_416_thumb.jpg]]](images/ru/CamoSelector/shot_416.jpg)
 
-> <details><summary>**mods/configs/PYmods/CamoSelector/CamoSelector.json**</summary>
+<details><summary>mods/configs/PYmods/CamoSelector/CamoSelector.json</summary><p>
 ```jaon
 {
 //  Глобальный триггер.
@@ -24,9 +24,9 @@
     "uniformOutfit": false
 }
 ```
-</details>
+</p></details>
 
-> <details><summary>**mods/configs/PYmods/CamoSelector/settings.json**</summary>
+<details><summary>mods/configs/PYmods/CamoSelector/settings.json</summary><p>
 ```jaon
 {
 //  Кастомизация стандартных камуфляжей.
@@ -45,9 +45,9 @@
     }
 }
 ```
-</details>
+</p></details>
 
-> <details><summary>**mods/configs/PYmods/CamoSelector/outfitCache.json**</summary>
+> <details><summary>mods/configs/PYmods/CamoSelector/outfitCache.json</summary><p>
 ```jaon
 {
 //  Здесь хранятся вручную установленные модом камуфляжи/надписи/стили/нувыпоняли.
@@ -73,9 +73,9 @@
     }
 } 
 ```
-</details>
+</p></details>
 
-> <details><summary>**mods/configs/PYmods/CamoSelector/camouflages/TestCamo/settings.xml**</summary>
+<details><summary>mods/configs/PYmods/CamoSelector/camouflages/TestCamo/settings.xml</summary><p>
 ```xml
 <settings xmlns:ussr="ussr" xmlns:germany="germany" xmlns:usa="usa" xmlns:china="china" xmlns:france="france" xmlns:uk="uk" xmlns:japan="japan" xmlns:czech="czech" xmlns:sweden="sweden">
     <!-- namespace'ы нужны, чтобы теги типа germany:G56_E-100 работали. -->
@@ -141,9 +141,9 @@
     </camouflages>
 </settings>
 ```
-</details>
+</p></details>
 
-> <details><summary>**mods/configs/PYmods/CamoSelector/camouflages/TestCamo/settings.json**</summary>
+<details><summary>mods/configs/PYmods/CamoSelector/camouflages/TestCamo/settings.json</summary><p>
 ```jaon
 {
     "TeamsCamo01_ally": {
@@ -160,4 +160,4 @@
     }
 }
 ```
-</details>
+</p></details>
