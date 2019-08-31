@@ -11,3 +11,7 @@
 [Оповещение о количестве фрагов и окончании боя \(UT_announcer\)](UT_announcer_RU_Home)  
 
 ## [Настраиваемая боевая роза команд \(RadialMenu\)](RadialMenu_RU_Home)  
+
+## Текстовые скрипты
+
+[Мод замены текстов \(ButtonReplacer\)](ButtonReplacer_RU_Home)  
