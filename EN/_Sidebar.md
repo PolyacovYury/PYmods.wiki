@@ -3,5 +3,6 @@
 
 [BanksLoader](BanksLoader_EN_Home)  
 [CamoSelector](CamoSelector_EN_Home)  
+[Horns](Horns_EN_Home)  
 [SoundEventInjector](SoundEventInjector_EN_Home)  
 [UT_announcer](UT_announcer_EN_Home)  
