@@ -1,7 +1,7 @@
 ## Настройка
 
-[[/images/ru/CamoSelector/MSAPI.jpg]]
-[[[/images/ru/CamoSelector/shot_416_thumb.jpg]]](images/ru/CamoSelector/shot_416.jpg)
+[[/images/CamoSelector/ru/MSAPI.jpg]]
+[[[/images/CamoSelector/ru/shot_416_thumb.jpg]]](images/CamoSelector/ru/shot_416.jpg)
 
 <details><summary>mods/configs/PYmods/CamoSelector/CamoSelector.json</summary><p>
 

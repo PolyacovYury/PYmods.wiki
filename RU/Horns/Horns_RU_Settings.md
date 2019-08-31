@@ -1,6 +1,6 @@
 # Настройка
 
-[[/images/ru/Horns/MSAPI.jpg]]
+[[/images/Horns/ru/MSAPI.jpg]]
 
 <details>
   <summary>mods/configs/PYmods/Horns/Horns.json</summary><p>

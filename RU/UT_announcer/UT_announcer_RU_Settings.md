@@ -1,7 +1,7 @@
 # Настройка
 
-[[/images/ru/UT_announcer/MSAPI.jpg]]
-[[/images/ru/UT_announcer/MSAPI_tooltip.jpg]]
+[[/images/UT_announcer/ru/MSAPI.jpg]]
+[[/images/UT_announcer/ru/MSAPI_tooltip.jpg]]
 
 <details>
   <summary>mods/configs/PYmods/UT_announcer/UT_announcer.json</summary><p>

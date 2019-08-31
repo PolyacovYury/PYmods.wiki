@@ -1,6 +1,6 @@
 # Настраиваемое боевое радиальное меню команд (RadialMenu)
 
-[[/images/ru/RadialMenu/promo.jpg]]
+[[/images/RadialMenu/ru/promo.jpg]]
 
 Возрождение всем известного мода от locastan, какое-то время поддерживаемого сначала tehHedger, потом - TRJ_VoRoN.
 

@@ -18,9 +18,9 @@
 
 **Все три скриншота сделаны с одного и того же реплея!**
 
-[[[/images/common/CamoSelector/example_teams_thumb_.jpg]]](images/common/CamoSelector/example_teams.jpg)  
-[[[/images/common/CamoSelector/example_random_thumb_.jpg]]](images/common/CamoSelector/example_random.jpg)  
-[[[/images/common/CamoSelector/example_off_thumb_.jpg]]](images/common/CamoSelector/example_off.jpg)  
+[[[/images/CamoSelector/common/example_teams_thumb.jpg]]](images/CamoSelector/common/example_teams.jpg)  
+[[[/images/CamoSelector/common/example_random_thumb.jpg]]](images/CamoSelector/common/example_random.jpg)  
+[[[/images/CamoSelector/common/example_off_thumb.jpg]]](images/CamoSelector/common/example_off.jpg)  
 
 ## Скачать
 
@@ -33,22 +33,22 @@
 <details>
   <summary>TeamsCamo01</summary><p>
 Союзник:<br/>
-<a href='images/common/CamoSelector/Teams_Camo_01_ally.jpg'>[[/images/common/CamoSelector/Teams_Camo_01_ally_thumb.jpg]]</a><br/>
+<a href='images/CamoSelector/common/Teams_Camo_01_ally.jpg'>[[/images/CamoSelector/common/Teams_Camo_01_ally_thumb.jpg]]</a><br/>
 Противник:<br/>
-<a href='images/common/CamoSelector/Teams_Camo_01_enemy.jpg'>[[/images/common/CamoSelector/Teams_Camo_01_enemy_thumb.jpg]]</a>
+<a href='images/CamoSelector/common/Teams_Camo_01_enemy.jpg'>[[/images/CamoSelector/common/Teams_Camo_01_enemy_thumb.jpg]]</a>
 </p></details>
 
 <details>
   <summary>TeamsCamo02</summary><p>
-<a href='images/common/CamoSelector/Teams_Camo_02.jpg'>[[/images/common/CamoSelector/Teams_Camo_02_thumb.jpg]]
+<a href='images/CamoSelector/common/Teams_Camo_02.jpg'>[[/images/CamoSelector/common/Teams_Camo_02_thumb.jpg]]
 </p></details>
 
 <details>
   <summary>Потерянный паттерн</summary><p>
 Союзник:<br/>
-<a href='images/common/CamoSelector/LostPattern_ally.jpg'>[[/images/common/CamoSelector/LostPattern_ally_thumb.jpg]]</a><br/>
+<a href='images/CamoSelector/common/LostPattern_ally.jpg'>[[/images/CamoSelector/common/LostPattern_ally_thumb.jpg]]</a><br/>
 Противник:<br/>
-<a href='images/common/CamoSelector/LostPattern_enemy.jpg'>[[/images/common/CamoSelector/LostPattern_enemy_thumb.jpg]]</a>
+<a href='images/CamoSelector/common/LostPattern_enemy.jpg'>[[/images/CamoSelector/common/LostPattern_enemy_thumb.jpg]]</a>
 </p></details></blockquote>
 
 ## На форумах
