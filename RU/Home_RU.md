@@ -1,4 +1,4 @@
 Добро пожаловать на wiki проекта PYmods (сборника модов от Polyacov_Yury)!
 
-[BanksLoader](BanksLoader_RU_Home)
-[CamoSelector](CamoSelector_RU_Home)
+[Загрузчик звуков aka BanksLoader](BanksLoader_RU_Home)  
+[Установщик камуфляжей aka CamoSelector](CamoSelector_RU_Home)  
