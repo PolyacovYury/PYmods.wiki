@@ -3,9 +3,9 @@
 [[/images/ru/CamoSelector/MSAPI.jpg]]
 [[[/images/ru/CamoSelector/shot_416_thumb.jpg]]](images/ru/CamoSelector/shot_416.jpg)
 
-<details><summary>mods/configs/PYmods/CamoSelector/CamoSelector.json</summary><p>
+<details><summary>mods/configs/PYmods/CamoSelector/CamoSelector.javascript</summary><p>
 
-```json
+```javascript
 {
 //  Глобальный триггер.
     "enabled": true,
@@ -27,9 +27,9 @@
 ```
 </p></details>
 
-<details><summary>mods/configs/PYmods/CamoSelector/settings.json</summary><p>
+<details><summary>mods/configs/PYmods/CamoSelector/settings.javascript</summary><p>
 
-```json
+```javascript
 {
 //  Кастомизация стандартных камуфляжей.
 //  Чёрный список танков. Идентификатор танка идентичен имени его xml-файла в scripts/item_defs/vehicles/.
@@ -49,9 +49,9 @@
 ```
 </p></details>
 
-<details><summary>mods/configs/PYmods/CamoSelector/outfitCache.json</summary><p>
+<details><summary>mods/configs/PYmods/CamoSelector/outfitCache.javascript</summary><p>
 
-```json
+```javascript
 {
 //  Здесь хранятся вручную установленные модом камуфляжи/надписи/стили/нувыпоняли.
 //  Это мои тестовые настройки, чтоб посмотреть, как что работает. У вас этот файл отсутствует и будет создан при первом запуске.
@@ -147,9 +147,9 @@
 ```
 </p></details>
 
-<details><summary>mods/configs/PYmods/CamoSelector/camouflages/TestCamo/settings.json</summary><p>
+<details><summary>mods/configs/PYmods/CamoSelector/camouflages/TestCamo/settings.javascript</summary><p>
 
-```json
+```javascript
 {
     "TeamsCamo01_ally": {
         "ally": true,  // ставить на союзников и игрока.
