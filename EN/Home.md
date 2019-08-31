@@ -1,5 +1,5 @@
-Welcome to the PYmods wiki!
+Welcome to the PYmods project (Polyacov_Yury's mod stash) wiki!
 
-[CamoSelector](CamoSelector_RU_Home)
+[BanksLoader](BanksLoader_EN_Home)
+[CamoSelector](CamoSelector_EN_Home)
 
-[[/images/ru/CamoSelector_MSAPI.jpg]]
