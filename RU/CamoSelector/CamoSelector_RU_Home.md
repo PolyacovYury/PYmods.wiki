@@ -1,4 +1,4 @@
-## Установщик своих и/или случайных камуфляжей (CamoSelector)
+# Установщик своих и/или случайных камуфляжей (CamoSelector)
 
 Модификация позволяет создавать свои камуфляжи и бесплатно устанавливать уже существующие в игре на любой танк.
 
@@ -14,7 +14,7 @@
 
 Для большинства наций в игре есть камуфляжи, которые нельзя купить, например - "Для Охоты": желтый, красный, серебристый и черный. Для каждой карты камуфляжи подбираются согласно её сезону, но у некоторых камуфляжей сезон указан неправильно. Например, красный камуфляж отмечен зимним, или белый - летним. С помощью контекстного меню в режиме "Установка" окна Внешнего вида сезон камуфляжа можно переопределять. Если встретите в бою танк с неподходящим для карты камуфляжем - можете изменить его сезон сами, а лучше - пришлите скриншот мне, что бы я обновил дефолтный конфиг мода.
 
-# Пример работы мода
+## Пример работы мода
 
 **Все три скриншота сделаны с одного и того же реплея!**
 
@@ -22,7 +22,7 @@
 [[[/images/common/CamoSelector/example_random_thumb_.jpg]]](images/common/CamoSelector/example_random.jpg)  
 [[[/images/common/CamoSelector/example_off_thumb_.jpg]]](images/common/CamoSelector/example_off.jpg)  
 
-# Скачать
+## Скачать
 
 Собственно сам мод: [ЯндексДиск](https://yadi.sk/d/UApXm6Tr3SckMX) [GoogleDrive](https://drive.google.com/open?id=1qplsyeofJUKINm2c2dZ1h51e2vwQS2vp)  
 Версия для теста: [ЯндексДиск](https://yadi.sk/d/yZ8zbLhu3SbiZe)  
@@ -51,14 +51,14 @@
 <a href='images/common/CamoSelector/LostPattern_enemy.jpg'>[[/images/common/CamoSelector/LostPattern_enemy_thumb.jpg]]</a>
 </p></details></blockquote>
 
-# На форумах
+## На форумах
 
 - [KoreanRandom](https://koreanrandom.com/forum/topic/35250-)
 - [WorldOfTanks](http://forum.worldoftanks.ru/index.php?/topic/1825657-)
 - [WGMods](https://wgmods.net/409/)
 - [4cheat](https://4cheat.ru/showthread.php?t=207621)
 
-# Спасибки
+## Спасибки
 - tratatank - за исходную идею, исходный код и GitHub :)
 - Blither! - за информационную, моральную и вообще поддержку в процессе.
 - Wargaming - за интересную задачку, которая не дала мне скучать долгими осенними вечерами :D

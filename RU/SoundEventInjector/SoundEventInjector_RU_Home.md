@@ -1,4 +1,4 @@
-## Инъектор звуковых событий (SoundEventInjector)
+# Инъектор звуковых событий (SoundEventInjector)
 
 
 Достаточно небольшой по коду, но очень мощный по функционалу скрипт. Позволит авторам звуковых модификаций не править xml-скрипты с описаниями модулей техники и прочей системной информации, а проводить контролируемую инъекцию информации о звуковых событиях в клиент игры.
@@ -15,19 +15,19 @@
 
 Несмотря на минусы, перекрываемые (и довольно тесно связанные с) плюсами, модификация довольно быстро набирает популярность.
 
-# Скачать
+## Скачать
 
 Собственно сам мод: [ЯндексДиск](https://yadi.sk/d/b-fqQA923Mqvwk) [GoogleDrive](https://drive.google.com/open?id=1UQWN0SrvAtnJdN_msddMLOd2WlSXDANX)  
 Громовые Орудия, собранные на его основе: [ЯндексДиск](https://yadi.sk/d/Ioxb9Ypj3Mjzsc) [GoogleDrive](https://drive.google.com/open?id=1T1gp79ZIifkhrU0WRfcInbhfQfiVVlIg)  
 
-# На форумах
+## На форумах
 
 - [KoreanRandom](https://koreanrandom.com/forum/topic/20551-)
 - [WorldOfTanks](http://forum.worldoftanks.ru/index.php?/topic/1821136-)
 - WGMods - coming soon
 - [4cheat](https://4cheat.ru/showthread.php?t=207612)
 
-# Спасибки
+## Спасибки
 
 ed76na - за замечательный звуковой мод, который и сподвиг меня на сие творение :)  
 Fedor_Saveliev - за дальнейшее тестирование мода и пинание меня.  
