@@ -27,21 +27,26 @@ post-8065-0-87674200-1476283307_thumb.jpgpost-8065-0-00111000-1476283309_thumb.j
 Пак камуфляжей (все архивы взаимно совместимы): ЯндексДиск GoogleDrive
 
 > В пак входят камуфляжи от WGL (40 штук), камуфляжи от @VX3X3V (8 штук) и 6 камуфляжей от @Blither!
-> <details><summary>**TeamsCamo01**</summary>
-Союзник:
-post-8065-0-76081500-1476457630_thumb.jpg
-Противник:
-post-8065-0-18693100-1476457636_thumb.jpg
-</details>
-> <details><summary>**TeamsCamo02**</summary>
-post-8065-0-48320300-1476457854_thumb.png
-</details>
-> <details><summary>**Потерянный паттерн**</summary>
-Противник:
-0dcf91f0d2e244db82a6784238e2fcd1.png
-Союзник:
-23c867348f2d4543b231ed0b1efb5e99.png
-</details>
+> <details>
+>     <summary>**TeamsCamo01**</summary>
+> Союзник:
+> post-8065-0-76081500-1476457630_thumb.jpg
+> Противник:
+> post-8065-0-18693100-1476457636_thumb.jpg
+> </details>
+
+> <details>
+>     <summary>**TeamsCamo02**</summary>
+> post-8065-0-48320300-1476457854_thumb.png
+> </details>
+
+> <details>
+>     <summary>**Потерянный паттерн**</summary>
+> Противник:
+> 0dcf91f0d2e244db82a6784238e2fcd1.png
+> Союзник:
+> 23c867348f2d4543b231ed0b1efb5e99.png
+> </details>
 
 # Спасибки
 - tratatank - за исходную идею, исходный код и GitHub :)
