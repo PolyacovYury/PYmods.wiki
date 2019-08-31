@@ -33,22 +33,22 @@
 <details>
   <summary>TeamsCamo01</summary><p>
 Союзник:<br/>
-post-8065-0-76081500-1476457630_thumb.jpg<br/>
+[ [[images/common/CamoSelector/Teams_Camo_01_ally_thumb.jpg]] ](images/common/CamoSelector/Teams_Camo_01_ally.jpg)<br/>
 Противник:<br/>
-post-8065-0-18693100-1476457636_thumb.jpg
+[ [[images/common/CamoSelector/Teams_Camo_01_enemy_thumb.jpg]] ](images/common/CamoSelector/Teams_Camo_01_enemy.jpg)
 </p></details>
 
 <details>
   <summary>TeamsCamo02</summary><p>
-post-8065-0-48320300-1476457854_thumb.png
+[ [[images/common/CamoSelector/Teams_Camo_02_thumb.jpg]] ](images/common/CamoSelector/Teams_Camo_02.jpg)
 </p></details>
 
 <details>
   <summary>Потерянный паттерн</summary><p>
-Противник:<br/>
-0dcf91f0d2e244db82a6784238e2fcd1.png<br/>
 Союзник:<br/>
-23c867348f2d4543b231ed0b1efb5e99.png
+[ [[images/common/CamoSelector/LostPattern_ally_thumb.jpg]] ](images/common/CamoSelector/LostPattern_ally.jpg)<br/>
+Противник:<br/>
+[ [[images/common/CamoSelector/LostPattern_enemy_thumb.jpg]] ](images/common/CamoSelector/LostPattern_enemy.jpg)
 </p></details></blockquote>
 
 # На форумах
