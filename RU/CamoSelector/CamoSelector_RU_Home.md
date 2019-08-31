@@ -24,31 +24,31 @@
 
 # Скачать
 
-Собственно сам мод: [ЯндексДиск](https://yadi.sk/d/UApXm6Tr3SckMX) [GoogleDrive](https://drive.google.com/open?id=1qplsyeofJUKINm2c2dZ1h51e2vwQS2vp)
-Версия для теста: [ЯндексДиск](https://yadi.sk/d/yZ8zbLhu3SbiZe)
-Пак камуфляжей (все архивы взаимно совместимы): [ЯндексДиск](https://yadi.sk/d/81GrS5VryJBeu) [GoogleDrive](https://yadi.sk/d/81GrS5VryJBeu)
+Собственно сам мод: [ЯндексДиск](https://yadi.sk/d/UApXm6Tr3SckMX) [GoogleDrive](https://drive.google.com/open?id=1qplsyeofJUKINm2c2dZ1h51e2vwQS2vp)  
+Версия для теста: [ЯндексДиск](https://yadi.sk/d/yZ8zbLhu3SbiZe)  
+Пак камуфляжей (все архивы взаимно совместимы): [ЯндексДиск](https://yadi.sk/d/81GrS5VryJBeu) [GoogleDrive](https://yadi.sk/d/81GrS5VryJBeu)  
 
 <blockquote>
 В пак входят камуфляжи от WGL (40 штук), камуфляжи от VX3X3V (8 штук) и 6 камуфляжей от Blither!
 <details>
   <summary>TeamsCamo01</summary><p>
 Союзник:<br/>
-[[[/images/common/CamoSelector/Teams_Camo_01_ally_thumb.jpg]]](images/common/CamoSelector/Teams_Camo_01_ally.jpg)<br/>
+<a href='images/common/CamoSelector/Teams_Camo_01_ally.jpg'>[[/images/common/CamoSelector/Teams_Camo_01_ally_thumb.jpg]]</a><br/>
 Противник:<br/>
-[[[/images/common/CamoSelector/Teams_Camo_01_enemy_thumb.jpg]]](images/common/CamoSelector/Teams_Camo_01_enemy.jpg)
+<a href='images/common/CamoSelector/Teams_Camo_01_enemy.jpg'>[[/images/common/CamoSelector/Teams_Camo_01_enemy_thumb.jpg]]</a>
 </p></details>
 
 <details>
   <summary>TeamsCamo02</summary><p>
-[[[/images/common/CamoSelector/Teams_Camo_02_thumb.jpg]]](images/common/CamoSelector/Teams_Camo_02.jpg)
+<a href='images/common/CamoSelector/Teams_Camo_02.jpg'>[[/images/common/CamoSelector/Teams_Camo_02_thumb.jpg]]
 </p></details>
 
 <details>
   <summary>Потерянный паттерн</summary><p>
 Союзник:<br/>
-[[[/images/common/CamoSelector/LostPattern_ally_thumb.jpg]]](images/common/CamoSelector/LostPattern_ally.jpg)<br/>
+<a href='images/common/CamoSelector/LostPattern_ally.jpg'>[[/images/common/CamoSelector/LostPattern_ally_thumb.jpg]]</a><br/>
 Противник:<br/>
-[[[/images/common/CamoSelector/LostPattern_enemy_thumb.jpg]]](images/common/CamoSelector/LostPattern_enemy.jpg)
+<a href='images/common/CamoSelector/LostPattern_enemy.jpg'>[[/images/common/CamoSelector/LostPattern_enemy_thumb.jpg]]</a>
 </p></details></blockquote>
 
 # На форумах
