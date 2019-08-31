@@ -3,7 +3,7 @@
 
 * * *
 
-## Установщик камуфляжей aka CamoSelector
+## Установщик камуфляжей (CamoSelector)
 
 - [Главная](CamoSelector_RU_Home)
 - [Настройка](CamoSelector_RU_Settings)

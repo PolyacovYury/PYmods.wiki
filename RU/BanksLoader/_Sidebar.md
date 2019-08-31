@@ -3,7 +3,7 @@
 
 * * *
 
-## Загрузчик звуков aka BanksLoader
+## Загрузчик звуков (BanksLoader)
 
 - [Главная](BanksLoader_RU_Home)
 - [Настройка](BanksLoader_RU_Settings)
