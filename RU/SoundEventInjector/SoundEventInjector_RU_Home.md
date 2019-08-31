@@ -22,7 +22,7 @@
 ## На форумах
 
 - [KoreanRandom](https://koreanrandom.com/forum/topic/20551-)
-- [WorldOfTanks](http://forum.worldoftanks.ru/index.php?/topic/1821136-)
+- [WorldOfTanks](http://forum.worldoftanks.ru/topic/1821136-)
 - WGMods - coming soon
 - [4cheat](https://4cheat.ru/showthread.php?t=207612)
 

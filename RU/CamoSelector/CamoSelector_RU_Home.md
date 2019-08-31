@@ -54,7 +54,7 @@
 ## На форумах
 
 - [KoreanRandom](https://koreanrandom.com/forum/topic/35250-)
-- [WorldOfTanks](http://forum.worldoftanks.ru/index.php?/topic/1825657-)
+- [WorldOfTanks](http://forum.worldoftanks.ru/topic/1825657-)
 - [WGMods](https://wgmods.net/409/)
 - [4cheat](https://4cheat.ru/showthread.php?t=207621)
 
