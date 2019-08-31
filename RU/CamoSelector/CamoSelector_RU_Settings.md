@@ -3,7 +3,7 @@
 [[/images/ru/CamoSelector/MSAPI.jpg]]
 [[[/images/ru/CamoSelector/shot_416_thumb.jpg]]](images/ru/CamoSelector/shot_416.jpg)
 
-<details><summary>mods/configs/PYmods/CamoSelector/CamoSelector.javascript</summary><p>
+<details><summary>mods/configs/PYmods/CamoSelector/CamoSelector.json</summary><p>
 
 ```javascript
 {
@@ -27,7 +27,7 @@
 ```
 </p></details>
 
-<details><summary>mods/configs/PYmods/CamoSelector/settings.javascript</summary><p>
+<details><summary>mods/configs/PYmods/CamoSelector/settings.json</summary><p>
 
 ```javascript
 {
@@ -49,7 +49,7 @@
 ```
 </p></details>
 
-<details><summary>mods/configs/PYmods/CamoSelector/outfitCache.javascript</summary><p>
+<details><summary>mods/configs/PYmods/CamoSelector/outfitCache.json</summary><p>
 
 ```javascript
 {
@@ -147,7 +147,7 @@
 ```
 </p></details>
 
-<details><summary>mods/configs/PYmods/CamoSelector/camouflages/TestCamo/settings.javascript</summary><p>
+<details><summary>mods/configs/PYmods/CamoSelector/camouflages/TestCamo/settings.json</summary><p>
 
 ```javascript
 {
