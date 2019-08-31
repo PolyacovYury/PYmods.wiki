@@ -1,6 +1,6 @@
 ## Настройка
 
-[[images/ru/CamoSelector_MSAPI.jpg]]
+[[/images/ru/CamoSelector_MSAPI.jpg]]
 
 2018-02-27_17-15-38.thumb.png.aa4beb218b662df8f2084fbf4ef2e286.png
 
