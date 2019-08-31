@@ -18,7 +18,9 @@
 
 **Все три скриншота сделаны с одного и того же реплея!**
 
-[[[/images/common/CamoSelector/example_teams_thumb_.jpg]]](images/common/CamoSelector/example_teams.jpg)[[[/images/common/CamoSelector/example_random_thumb_.jpg]]](images/common/CamoSelector/example_random.jpg)[[[/images/common/CamoSelector/example_off_thumb_.jpg]]](images/common/CamoSelector/example_off.jpg)
+[[[/images/common/CamoSelector/example_teams_thumb_.jpg]]](images/common/CamoSelector/example_teams.jpg)  
+[[[/images/common/CamoSelector/example_random_thumb_.jpg]]](images/common/CamoSelector/example_random.jpg  
+)[[[/images/common/CamoSelector/example_off_thumb_.jpg]]](images/common/CamoSelector/example_off.jpg)  
 
 # Скачать
 
