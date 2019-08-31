@@ -1,10 +1,7 @@
 ## Настройка
 
-[[/images/ru/CamoSelector_MSAPI.jpg]]
-
-2018-02-27_17-15-38.thumb.png.aa4beb218b662df8f2084fbf4ef2e286.png
-
-shot_305.thumb.jpg.f9dbd5bc9b77b4e24f6538b3fb5b0c26.jpgshot_306.thumb.jpg.f1a35c4b308fc13549823cef69ebbaa8.jpg
+[[/images/ru/CamoSelector/MSAPI.jpg]]
+[[[/images/ru/CamoSelector/shot_416_thumb.jpg]]](images/ru/CamoSelector/shot_416.jpg)
 
 > <details><summary>**mods/configs/PYmods/CamoSelector/CamoSelector.json**</summary>
 ```jaon
