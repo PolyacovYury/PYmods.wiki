@@ -15,3 +15,5 @@
 ## Текстовые скрипты
 
 [Мод замены текстов \(ButtonReplacer\)](ButtonReplacer_RU_Home)  
+[Ангарный Краскопульт \(HangarPainter\)](HangarPainter_RU_Home)  
+[Локализационный отладчик \(i18nDebugger\)](i18nDebugger_RU_Home)  

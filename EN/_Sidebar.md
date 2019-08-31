@@ -15,3 +15,5 @@
 ## Text-related scripts
 
 [ButtonReplacer](ButtonReplacer_EN_Home)  
+[HangarPainter](HangarPainter_EN_Home)  
+[i18nDebugger](i18nDebugger_RU_Home)  
