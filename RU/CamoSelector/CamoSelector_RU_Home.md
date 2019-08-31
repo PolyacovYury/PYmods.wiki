@@ -53,7 +53,10 @@ post-8065-0-48320300-1476457854_thumb.png
 
 # На форумах
 
-| [KoreanRandom](https://koreanrandom.com/forum/topic/35250-) | [WorldOfTanks]() | [4cheat]() |
+- [KoreanRandom](https://koreanrandom.com/forum/topic/35250-)
+- [WorldOfTanks](http://forum.worldoftanks.ru/index.php?/topic/1825657-)
+- [WGMods](https://wgmods.net/409/)
+- [4cheat](https://4cheat.ru/showthread.php?t=207621)
 
 # Спасибки
 - tratatank - за исходную идею, исходный код и GitHub :)
