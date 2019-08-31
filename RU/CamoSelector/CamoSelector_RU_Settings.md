@@ -47,7 +47,7 @@
 ```
 </p></details>
 
-> <details><summary>mods/configs/PYmods/CamoSelector/outfitCache.json</summary><p>
+<details><summary>mods/configs/PYmods/CamoSelector/outfitCache.json</summary><p>
 ```jaon
 {
 //  Здесь хранятся вручную установленные модом камуфляжи/надписи/стили/нувыпоняли.
