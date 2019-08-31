@@ -558,4 +558,4 @@
 }
 ```
 </p></details>
-Список будет дополняться, рекомендации - добавляться, вопросы - отвечаться. Пишите в тему.
+Список будет дополняться, рекомендации - добавляться, вопросы - отвечаться. Пишите в [топики на форумах](https://github.com/PolyacovYury/PYmods/wiki/SoundEventInjector_RU_Home#На-форумах) или создавайте тикеты в [issue tracker](https://github.com/PolyacovYury/PYmods/issues)'е.
