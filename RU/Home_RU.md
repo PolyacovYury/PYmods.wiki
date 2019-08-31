@@ -1,5 +1,4 @@
-Welcome to the PYmods wiki!
+Добро пожаловать на wiki проекта PYmods (сборника модов от Polyacov_Yury)!
 
+[BanksLoader](BanksLoader_RU_Home)
 [CamoSelector](CamoSelector_RU_Home)
-
-[[/images/ru/CamoSelector_MSAPI.jpg]]
