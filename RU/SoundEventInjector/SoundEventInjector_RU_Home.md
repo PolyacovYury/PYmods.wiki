@@ -15,3 +15,12 @@
 
 Несмотря на минусы, перекрываемые (и довольно тесно связанные с) плюсами, модификация довольно быстро набирает популярность.
 
+# Скачать
+
+Собственно сам мод: [ЯндексДиск](https://yadi.sk/d/b-fqQA923Mqvwk) [GoogleDrive](https://drive.google.com/open?id=1UQWN0SrvAtnJdN_msddMLOd2WlSXDANX)  
+Громовые Орудия, собранные на его основе: [ЯндексДиск](https://yadi.sk/d/Ioxb9Ypj3Mjzsc) [GoogleDrive](https://drive.google.com/open?id=1T1gp79ZIifkhrU0WRfcInbhfQfiVVlIg)  
+
+# Спасибки
+
+ed76na - за замечательный звуковой мод, который и сподвиг меня на сие творение :)  
+Fedor_Saveliev - за дальнейшее тестирование мода и пинание меня  
