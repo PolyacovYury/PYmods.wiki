@@ -4,7 +4,8 @@
 [[[/images/ru/CamoSelector/shot_416_thumb.jpg]]](images/ru/CamoSelector/shot_416.jpg)
 
 <details><summary>mods/configs/PYmods/CamoSelector/CamoSelector.json</summary><p>
-```jaon
+
+```json
 {
 //  Глобальный триггер.
     "enabled": true,
@@ -27,7 +28,8 @@
 </p></details>
 
 <details><summary>mods/configs/PYmods/CamoSelector/settings.json</summary><p>
-```jaon
+
+```json
 {
 //  Кастомизация стандартных камуфляжей.
 //  Чёрный список танков. Идентификатор танка идентичен имени его xml-файла в scripts/item_defs/vehicles/.
@@ -48,7 +50,8 @@
 </p></details>
 
 <details><summary>mods/configs/PYmods/CamoSelector/outfitCache.json</summary><p>
-```jaon
+
+```json
 {
 //  Здесь хранятся вручную установленные модом камуфляжи/надписи/стили/нувыпоняли.
 //  Это мои тестовые настройки, чтоб посмотреть, как что работает. У вас этот файл отсутствует и будет создан при первом запуске.
@@ -76,6 +79,7 @@
 </p></details>
 
 <details><summary>mods/configs/PYmods/CamoSelector/camouflages/TestCamo/settings.xml</summary><p>
+
 ```xml
 <settings xmlns:ussr="ussr" xmlns:germany="germany" xmlns:usa="usa" xmlns:china="china" xmlns:france="france" xmlns:uk="uk" xmlns:japan="japan" xmlns:czech="czech" xmlns:sweden="sweden">
     <!-- namespace'ы нужны, чтобы теги типа germany:G56_E-100 работали. -->
@@ -144,7 +148,8 @@
 </p></details>
 
 <details><summary>mods/configs/PYmods/CamoSelector/camouflages/TestCamo/settings.json</summary><p>
-```jaon
+
+```json
 {
     "TeamsCamo01_ally": {
         "ally": true,  // ставить на союзников и игрока.
