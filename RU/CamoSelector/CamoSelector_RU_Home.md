@@ -18,9 +18,9 @@
 
 **Все три скриншота сделаны с одного и того же реплея!**
 
-[ [[/images/common/CamoSelector/example_teams_thumb.jpg]] ](/images/common/CamoSelector/example_teams.jpg)
-[ [[/images/common/CamoSelector/example_random_thumb.jpg]] ](/images/common/CamoSelector/example_random.jpg)
-[ [[/images/common/CamoSelector/example_off_thumb.jpg]] ](/images/common/CamoSelector/example_off.jpg)
+[[[/images/common/CamoSelector/example_teams_thumb.jpg]]](images/common/CamoSelector/example_teams.jpg)
+[[[/images/common/CamoSelector/example_random_thumb.jpg]]](images/common/CamoSelector/example_random.jpg)
+[[[/images/common/CamoSelector/example_off_thumb.jpg]]](images/common/CamoSelector/example_off.jpg)
 
 # Скачать
 
@@ -33,22 +33,22 @@
 <details>
   <summary>TeamsCamo01</summary><p>
 Союзник:<br/>
-[ [[/images/common/CamoSelector/Teams_Camo_01_ally_thumb.jpg]] ](/images/common/CamoSelector/Teams_Camo_01_ally.jpg)<br/>
+[[[/images/common/CamoSelector/Teams_Camo_01_ally_thumb.jpg]]](images/common/CamoSelector/Teams_Camo_01_ally.jpg)<br/>
 Противник:<br/>
-[ [[/images/common/CamoSelector/Teams_Camo_01_enemy_thumb.jpg]] ](/images/common/CamoSelector/Teams_Camo_01_enemy.jpg)
+[[[/images/common/CamoSelector/Teams_Camo_01_enemy_thumb.jpg]]](images/common/CamoSelector/Teams_Camo_01_enemy.jpg)
 </p></details>
 
 <details>
   <summary>TeamsCamo02</summary><p>
-[ [[/images/common/CamoSelector/Teams_Camo_02_thumb.jpg]] ](/images/common/CamoSelector/Teams_Camo_02.jpg)
+[[[/images/common/CamoSelector/Teams_Camo_02_thumb.jpg]]](images/common/CamoSelector/Teams_Camo_02.jpg)
 </p></details>
 
 <details>
   <summary>Потерянный паттерн</summary><p>
 Союзник:<br/>
-[ [[/images/common/CamoSelector/LostPattern_ally_thumb.jpg]] ](/images/common/CamoSelector/LostPattern_ally.jpg)<br/>
+[[[/images/common/CamoSelector/LostPattern_ally_thumb.jpg]]](images/common/CamoSelector/LostPattern_ally.jpg)<br/>
 Противник:<br/>
-[ [[/images/common/CamoSelector/LostPattern_enemy_thumb.jpg]] ](/images/common/CamoSelector/LostPattern_enemy.jpg)
+[[[/images/common/CamoSelector/LostPattern_enemy_thumb.jpg]]](images/common/CamoSelector/LostPattern_enemy.jpg)
 </p></details></blockquote>
 
 # На форумах
