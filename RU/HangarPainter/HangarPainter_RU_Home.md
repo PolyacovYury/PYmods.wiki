@@ -1,6 +1,6 @@
 # Ангарный Краскопульт
 
-0968b2768a.png
+[[[/images/HangarPainter/ru/promo_thumb.jpg]]](images/HangarPainter/ru/promo.jpg)  
 
 Внимание! Имена, фамилии и звания танкистов в меню пересадки отображаются не совсем правильно. Их перекраску можно отключить в настройках. Об остальных ошибках просьба сообщать (со скриншотами) в топики на форумах (см. ниже) или в [issue tracker](https://github.com/PolyacovYury/PYmods/issues).
 

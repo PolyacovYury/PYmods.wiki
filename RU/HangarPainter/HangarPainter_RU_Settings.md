@@ -1,6 +1,6 @@
 # Настройка
 
-[[images/HangarPainter/ru/MSAPI.jpg]]
+[[/images/HangarPainter/ru/MSAPI.jpg]]
 
 <details>
   <summary>mods/configs/PYmods/HangarPainter/HangarPainter.json</summary><p>
